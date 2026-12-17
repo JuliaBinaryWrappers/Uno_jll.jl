@@ -1,161 +1,126 @@
 [[Uno]]
 arch = "aarch64"
-git-tree-sha1 = "c9d722460869cec95bfbf4dbe326d0ae1829ad8c"
+git-tree-sha1 = "435cffef4513294c0ae78a83152ddfd2cbadf049"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[Uno.download]]
-    sha256 = "fe4b1984e08de2296415ebc85f638bcedf7f6a7005db5d07ee740527e9865c66"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "550341bcee3341e74be5ba273bd6876567a71703042f11708bd541d91c0f9240"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-apple-darwin-libgfortran5.tar.gz"
 [[Uno]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "607c889d9edd3f225628f044203f6413f8e78f64"
+git-tree-sha1 = "11b0b292035104abed656d4426fecd6d4568e58d"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "7e59ebba4a6261ea54640ef2c377acd0791217c8742969d8b735b5a371f248c9"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz"
+    sha256 = "690d78b3766c2cae6b83c19fd64bbd2ba2df35d29913516babd2d8d6feca717e"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5f9358d29e2e469a27ae3343a61bbcf9a36ee959"
+git-tree-sha1 = "e05f9436e7c65191056dececfed254d57035a6eb"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "be9d0e6b7be45626d3f013c88994c4a85a0c67b59f724590945a17cd2d01ca66"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.aarch64-linux-musl-libgfortran5-cxx11.tar.gz"
+    sha256 = "29091c451b3de198ac307350cfcd0d7350168d48a1ac1349820f1a911f5ba06b"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-linux-musl-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "02316977d0edf9ba251aa16780d8c8763770941f"
+git-tree-sha1 = "926b16ceb54de4a4c7340818a233ec99581a32de"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "784dec9fb7e72b806529a6999fe75dc50bebf61ce591564b7aff1dd59ef55499"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.armv6l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
-[[Uno]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "e04b35e82ea0889adc247e31cc9891c67e151c41"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Uno.download]]
-    sha256 = "6e7cbc42f1387c9a4c4078bd1e0b359156fdbcea193e7f96d2949f7afdbde210"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.armv6l-linux-musleabihf-libgfortran5-cxx11.tar.gz"
+    sha256 = "86a96bb5d3737895a17ae0d5c4439edbaa01c20f9a5abaee83ec27fbb2fc4494"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.armv6l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4dc418c33412b2fa46369686ae62ce1e6a908709"
+git-tree-sha1 = "3ee9ef0218014a06c76584ea359d95d3d0741647"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "db3fd1bdc5655a79a71ea1135bb229b97e692de69e03e22534b48d76972afd3d"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.armv7l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
-[[Uno]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d40e5c971f6a99df83e85e0311ea53c9b6a69b9f"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Uno.download]]
-    sha256 = "e13893c7617458154ac5f2a6fc8753b65e78b141d33d0d7064668aa5408dec06"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.armv7l-linux-musleabihf-libgfortran5-cxx11.tar.gz"
+    sha256 = "5f78fa05ee02f86d6dc2c6f2df7b62359810b3aeca33c6398759281b51059750"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.armv7l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7fe6fbb8d695c272675346af6eee0a0dd3b37b1c"
+git-tree-sha1 = "a719d654caeaa67b024c348417a1855a2083ad33"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "0f06ff5eae10b5ff9c0f17aa921f93eb27d8206d0f64430fb156d0f1fe5ede33"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.i686-linux-gnu-libgfortran5-cxx11.tar.gz"
+    sha256 = "8df4492529c033a35b37c311623360d4a27afa1f41ba3cbfbe6481dfd8087429"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.i686-linux-gnu-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e9c8ffb123a562283d30d4c376e04f4b3da7f6ca"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Uno.download]]
-    sha256 = "70a8a304a4352d5cc8ddf329faac22739b5a7217e152537dbdcec9c11469faab"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.i686-linux-musl-libgfortran5-cxx11.tar.gz"
-[[Uno]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "8d24b18de6a0f9638a80c61142ab68973a90600a"
+git-tree-sha1 = "dea13e9a34d2cd798d2230bdfbc554e11f92aa79"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[Uno.download]]
-    sha256 = "b386c3a0eea5043ece8803a6b2d4ffe2da85e022bb125c000a3397b97e540af2"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.i686-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "4eb200c54fdd84a1737bfe86337f12452d98f24ec7573b9e6dcaa47acfad900b"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.i686-w64-mingw32-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "x86_64"
-git-tree-sha1 = "1fa42048e75ebeb550b554d7f3486fe20bc892b7"
+git-tree-sha1 = "4493543d1853c73da233d5c862f3850fa6977087"
 libgfortran_version = "5.0.0"
 os = "macos"
 
     [[Uno.download]]
-    sha256 = "6a606c4cbb9ed19dca74e42751b64c54c6f5bf2f85082b05055a5137ed03ee51"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "0754d2236f9e6500cd2e982febcba317feaeaac074ad1fec07c65c4c807b4a36"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-apple-darwin-libgfortran5.tar.gz"
 [[Uno]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "90df555b5650f0daf2c1c8a2195e1e796e8970ce"
+git-tree-sha1 = "46d5c6d5c841d5d65f45405b23190b5bb95010c7"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "41d8c525f326e82200201dac3935ef1488645a405b171cd7e4dad7effee463ed"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz"
+    sha256 = "40a7bbfd478bc0301f6088649ef9fe27e2a8887572d3d258f92cbfc05be5abd8"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "58af0740a16f8525865b44c9ec6e02eb9bacc9b9"
+git-tree-sha1 = "ec60793b1fd93edea1ed13f5500f4343df8220f8"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Uno.download]]
-    sha256 = "b28b725cf32fdd7ff7f7653c9e2c1dc318ac8cc7975b1d18ed4bbd1f73124322"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.x86_64-linux-musl-libgfortran5-cxx11.tar.gz"
+    sha256 = "62f251307529c9a4cedcff9bfc68df6988a7b799d137cca3627102ddd52253aa"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-linux-musl-libgfortran5-cxx11.tar.gz"
 [[Uno]]
 arch = "x86_64"
-git-tree-sha1 = "d4f43afa184d9c440abf5332be8ddda5ec7d8dcc"
+git-tree-sha1 = "2b4d18a74a83e476d609a4e4d40aff0d2d66eb78"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 
     [[Uno.download]]
-    sha256 = "e93c3ca40f77f6f93542d9a18111b610d1aae3e75117f05aa7f1e0cf48d2ba62"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+    sha256 = "ac0aeb913fc36f1954cb269f461442effca8496f89d8bdacb1c4de4ebed66047"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-unknown-freebsd-libgfortran5.tar.gz"
 [[Uno]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a66e74ff2012c1a0494e1cc9d74f4d592641d4ca"
+git-tree-sha1 = "bfd65390277e0dd648b6739008132faf80568e30"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[Uno.download]]
-    sha256 = "687d99988776dae04922de015ae6215ce0b3a99267a2236470a082c2093d91cf"
-    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v2.9.3+0/Uno.v2.9.3.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "8dd65088b58657be5f5f2cde34090d5baf9e42c6f580756e57ae0bf617ebf324"
+    url = "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"

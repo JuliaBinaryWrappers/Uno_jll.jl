@@ -4,17 +4,17 @@ export amplexe, libuno, libuno_a
 using HiGHS_jll
 using HSL_jll
 using METIS_jll
-using ASL_jll
+using ASL2_jll
 using MUMPS_seq_jll
 using SPRAL_jll
 using libblastrampoline_jll
 using LLVMOpenMP_jll
 JLLWrappers.@generate_wrapper_header("Uno")
 JLLWrappers.@declare_executable_product(amplexe)
-JLLWrappers.@declare_library_product(libuno, "@rpath/libuno.dylib")
+JLLWrappers.@declare_library_product(libuno, "@rpath/libuno.3.dylib")
 JLLWrappers.@declare_file_product(libuno_a)
 function __init__()
-    JLLWrappers.@generate_init_header(HiGHS_jll, HSL_jll, METIS_jll, ASL_jll, MUMPS_seq_jll, SPRAL_jll, libblastrampoline_jll, LLVMOpenMP_jll)
+    JLLWrappers.@generate_init_header(HiGHS_jll, HSL_jll, METIS_jll, ASL2_jll, MUMPS_seq_jll, SPRAL_jll, libblastrampoline_jll, LLVMOpenMP_jll)
     JLLWrappers.@init_executable_product(
         amplexe,
         "bin/uno_ampl",
@@ -22,7 +22,7 @@ function __init__()
 
     JLLWrappers.@init_library_product(
         libuno,
-        "lib/libuno.dylib",
+        "lib/libuno.3.0.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
