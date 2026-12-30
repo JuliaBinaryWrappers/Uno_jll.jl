@@ -22,7 +22,7 @@ function __init__()
 
     JLLWrappers.@init_library_product(
         libuno,
-        "lib/libuno.3.0.0.dylib",
+        "lib/libuno.3.0.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

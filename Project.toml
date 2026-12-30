@@ -1,4 +1,4 @@
-version = "3.0.0+0"
+version = "3.0.1+0"
 name = "Uno_jll"
 uuid = "396d5378-14f1-5ab1-981d-48acd51740ed"
 
@@ -23,5 +23,5 @@ JLLWrappers = "1.7.0"
 HiGHS_jll = "=1.16.0"
 libblastrampoline_jll = "5.4.0"
 Artifacts = "< 0.0.1, 1"
-ASL2_jll = "2025.11.21"
+ASL2_jll = "2026.11.11"
 MUMPS_seq_jll = "~500.900.100"
